@@ -1,0 +1,18 @@
+CSD622 Pattern Recognition and Data Mining
+
+Extract the entire ZIP and keep the task folders together.
+Install Python 3.12. On Windows, open PowerShell inside PATTERN_RECOGNITION
+and run these commands:
+
+  py -3.12 -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r Submission\requirements.txt
+  .\.venv\Scripts\python.exe -m jupyterlab
+
+Open Submission/CSD622_Portfolio.ipynb in JupyterLab.
+Choose Kernel > Restart Kernel and Run All Cells.
+All datasets, including the Online Retail II workbook, are included.
+An internet connection is needed for the initial dependency installation.
+Each task notebook can also run separately from its own folder.
+
+Submission contains the combined notebook, report, and pinned dependencies.
+Reference contains the original coursework tutorial.

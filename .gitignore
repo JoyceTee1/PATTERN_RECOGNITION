@@ -1,0 +1,19 @@
+# Local Python and Jupyter state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.validation_deps/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local validation output
+validation_*.ipynb
+CSD622_GitHub_Ready.zip
